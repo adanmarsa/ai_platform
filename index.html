@@ -1,14 +1,58 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
+    <link rel="stylesheet" href="./src/style.css" />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>AI Project Platform</title>
-    <link rel="stylesheet" href="./style.css" />
+    <title>AI Platform</title>
   </head>
   <body>
-    <h1>AI Project Platform</h1>
-    <div id="app"></div>
-    <script type="module" src="./index.js"></script>
+    <header>
+      <h1>AI Project Submission</h1>
+    </header>
+
+    <main>
+      <section class="registration">
+        <h2>Register</h2>
+        <form id="registerForm">
+          <input type="text" placeholder="Name" required />
+          <input type="email" placeholder="Email" required />
+          <button type="submit">Register</button>
+        </form>
+      </section>
+
+      <section class="upload">
+        <h2>Submit Project</h2>
+        <form id="projectForm">
+          <input type="text" placeholder="Project Name" required />
+          <select>
+            <option value="">Select Field</option>
+            <option value="ML">Machine Learning</option>
+            <option value="NLP">NLP</option>
+            <option value="CV">Computer Vision</option>
+          </select>
+          <textarea placeholder="Project Description"></textarea>
+          <button type="submit">Upload</button>
+        </form>
+      </section>
+      <select id="filterField">
+        <option value="all">All Fields</option>
+        <option value="AI">AI</option>
+        <option value="Web">Web</option>
+        <option value="Mobile">Mobile</option>
+      </select>
+
+      <section class="projects">
+        <h2>Submitted Projects</h2>
+        <div id="projectList"></div>
+      </section>
+
+      <section class="timer">
+        <h2>Deadline Countdown</h2>
+        <p id="countdown"></p>
+      </section>
+    </main>
+
+    <script src="./src/index.js" type="module"></script>
   </body>
 </html>
